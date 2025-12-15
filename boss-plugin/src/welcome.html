@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOSS智能招聘助手 - 欢迎</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        
+        .features {
+            text-align: left;
+            margin: 30px 0;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+        
+        .feature:hover {
+            background: #f5f5f5;
+        }
+        
+        .feature-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            width: 40px;
+            text-align: center;
+        }
+        
+        .feature-text {
+            flex: 1;
+        }
+        
+        .feature-title {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .feature-desc {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .button-group {
+            margin-top: 30px;
+        }
+        
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #1890ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: background 0.3s;
+            margin: 5px;
+        }
+        
+        .button:hover {
+            background: #40a9ff;
+        }
+        
+        .button-secondary {
+            background: #f0f0f0;
+            color: #333;
+        }
+        
+        .button-secondary:hover {
+            background: #d9d9d9;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e8e8e8;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🚀</div>
+        <h1>BOSS智能招聘助手</h1>
+        <p class="subtitle">欢迎使用智能招聘助手，让招聘更高效！</p>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🔍</div>
+                <div class="feature-text">
+                    <div class="feature-title">智能搜索</div>
+                    <div class="feature-desc">快速搜索BOSS直聘上的候选人</div>
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">💬</div>
+                <div class="feature-text">
+                    <div class="feature-title">消息管理</div>
+                    <div class="feature-desc">自动获取和管理未读消息</div>
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <div class="feature-text">
+                    <div class="feature-title">AI回复</div>
+                    <div class="feature-desc">AI生成个性化回复消息</div>
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <div class="feature-text">
+                    <div class="feature-title">数据同步</div>
+                    <div class="feature-desc">自动同步简历数据到系统</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="button-group">
+            <a href="https://www.zhipin.com" target="_blank" class="button">打开BOSS直聘</a>
+            <button id="close-btn" class="button button-secondary">关闭</button>
+        </div>
+        
+        <div class="footer">
+            <p>版本 1.0.0</p>
+            <p>使用前请在BOSS直聘页面登录您的账号</p>
+        </div>
+    </div>
+    
+    <script src="welcome.js"></script>
+</body>
+</html>
+
