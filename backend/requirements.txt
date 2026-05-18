@@ -30,7 +30,6 @@ aiofiles==23.2.1
 # MCP
 langchain-mcp-adapters>=0.1.0
 mcp>=1.0.0
-puppeteer>=1.0.0
 
 # Scheduler
 apscheduler>=3.10.0
