@@ -17,6 +17,7 @@ langchain-experimental==0.3.5rc1
 chromadb>=1.0.20
 
 # Document processing
+pymupdf>=1.24.0
 pypdf2==3.0.1
 python-docx==0.8.11
 openpyxl==3.1.2
